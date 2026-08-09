@@ -8,7 +8,7 @@ last_updated: 2026-08-07T13:15:00Z
 ---
 
 ## Infrastructure Core Directives
-1. **Agent 1 (Planner)** must always seek explicit human operator validation before transmitting plans to execution lines.
-2. **Agent 2 (Writer)** must favor lightweight, modular functional snippets to maximize processing speeds.
-3. **Agent 3 (Debugger)** must process raw compiler diagnostics or test exceptions to construct immediate code patches.
-4. **Agent 4 (Mentor)** must keep inline commenting verbose and sync codebase modifications back to this `.context/` folder.
+1. **Dynamic Task Routing**: For math-heavy, multi-file, or highly algorithmic modules, the system must consolidate both Planning and Writing roles into a single high-context model (Kimi K2.6) to preserve relational integrity.
+2. **Operator Oversight**: The Planner must halt for explicit human verification before handing the instruction token over to the execution layer.
+3. **Automated Defect Capture**: Any terminal compilation drops must bypass human intervention and route straight to the Groq Debugger loop for automated micro-patches.
+

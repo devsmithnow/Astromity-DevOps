@@ -21,4 +21,4 @@ Our infrastructure rejects rigid model lock-in, utilizing a **Dynamic Context Ro
 This environment rejects expensive external vector storage databases. Instead, it utilizes **Google's Open Knowledge Format (OKF)** to store architecture rules and code history maps directly inside the plain-text `.context/` workspace folder, fully exploiting native **Prompt Caching** to reduce token costs by up to 80%.
 
 ## 🚀 Sandbox Implementations
-* **astromity_birth_validator**: A robust validation module designed to parse and verify complex user birth parameters (Date, Time, Location) with zero-fault tolerances.
+* **astromity_birth_validator** (`v1.1.1`): A robust collect-all validation module that accumulates every violation across year/month/day/utc_offset before returning a full diagnostic report. Published wheel available under `dist/`.

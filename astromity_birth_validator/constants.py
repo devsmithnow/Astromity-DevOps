@@ -37,11 +37,13 @@ BOUNDS_DAY_MAX: int = 31  # Syntactic ceiling; real ceiling varies by month.
 # ---------------------------------------------------------------------------
 # UTC Offset Contract (Option A — Strict Numeric)
 # ---------------------------------------------------------------------------
-# Regex: optional sign, hour 00-14, colon, minute 00-59.
-# Note: +14:00 and -12:00 are the extrema of real-world zones; we cap at 14
-# to remain future-proof without bloating the table.
+# Regex: optional sign, hour 00-23, colon, minute 00-59.
+# The regex is intentionally permissive (00-23) — the numeric range check
+# in offset.py enforces the ±14:00 ceiling, so semantically out-of-range
+# values (e.g., +15:00) receive ERR_OFFSET_RANGE rather than
+# ERR_OFFSET_FORMAT, satisfying the diagnostic precision contract.
 OFFSET_PATTERN: re.Pattern[str] = re.compile(
-    r"^[+-](0\d|1[0-4]):[0-5]\d$"
+    r"^[+-]([01]\d|2[0-3]):[0-5]\d$"
 )
 OFFSET_MAX_HOURS: int = 14
 OFFSET_MAX_MINUTES: int = 59

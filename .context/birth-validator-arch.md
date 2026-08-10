@@ -2,9 +2,9 @@
 type: structural_context
 project: "Astromity-DevOps"
 component: "BirthDataValidator"
-version: "1.1.0"
+version: "1.1.1"
 architecture: "Multi-Agent Stateless Assembly Line"
-last_updated: 2026-08-07T13:15:00Z
+last_updated: 2026-08-07T14:20:00Z
 ---
 
 ## Validated Operator Requirements
@@ -33,7 +33,7 @@ last_updated: 2026-08-07T13:15:00Z
 | `YearValidator` | int ∈ [1900, 2100] | `YEAR_OUT_OF_RANGE` |
 | `MonthValidator` | int ∈ [1, 12] | `MONTH_OUT_OF_RANGE` |
 | `DayValidator` | int ∈ [1, 31] (syntactic) | `DAY_OUT_OF_RANGE` |
-| `UtcOffsetValidator` | regex `^[+-](0[0-9]\|1[0-4]):[0-5][0-9]$` | `OFFSET_FORMAT_INVALID`, `OFFSET_OUT_OF_RANGE` |
+| `UtcOffsetValidator` | regex `^[+-]([01]\d\|2[0-3]):[0-5]\d$` (syntactic; ±14:00 ceiling enforced in numeric pass) | `OFFSET_FORMAT_INVALID`, `OFFSET_OUT_OF_RANGE` |
 
 ### Stage 3: Cross-Field Validators (Run only if Stage 2 passed for relevant fields)
 - **Month-Day Coherence:** Validate day against real calendar month lengths. Error: `DAY_INVALID_FOR_MONTH`.

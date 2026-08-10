@@ -30,7 +30,7 @@ Context Sync: `.context/birth-validator-arch.md` v1.1.0
 from __future__ import annotations
 
 from astromity_birth_validator.pipeline import run_pipeline
-from astromity_birth_validator.models import BirthDataInput, DiagnosticReport
+from astromity_birth_validator.models import DiagnosticReport
 
 
 def validate_birth_data(raw_input: dict) -> DiagnosticReport:
